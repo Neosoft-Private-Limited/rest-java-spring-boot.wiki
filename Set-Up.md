@@ -23,4 +23,4 @@ This project uses Gradle for dependency management. After cloning, refresh the G
 
 ## 5. Swagger endpoints
 Access the available endpoints at
-> `http://localhost:8080/swagger-ui/index.html?configUrl=/v3/api-docs/swagger-config`
+> http://localhost:8080/swagger-ui/index.html?configUrl=/v3/api-docs/swagger-config
