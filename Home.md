@@ -29,10 +29,3 @@ All dependencies flow _inwards_ and Core has no dependency on any other layer. I
 
 The **Infrastructure** layer contains classes for accessing external resources such as file systems, web services, SMTP, and so on. These classes should be based on interfaces defined within the Application layer.
 Whenever there is a requirement to communicate with an external source, we implement it on the Infrastructure Layer. For example, Database or other Services will be included here.
-
-
-### WebUI
-
-The **WebUI** layer represents the Presentation layer, where you would put in the project that the user can interact with. This project is a _SPA (single page app)_ based on ASP.NET Core. This layer depends on both the **Application** and **Infrastructure** layers. The dependency on Infrastructure is only to support dependency injection. Therefore _Startup.cs_ should include the only reference to Infrastructure.
-
-The key concept of Clean Architecture is that the inner layer should not know about the outer layer but the outer layer should know about the inner layer. So, Core will have no project reference. But, infrastructure will know about Core. And, API will know about all three layers.
