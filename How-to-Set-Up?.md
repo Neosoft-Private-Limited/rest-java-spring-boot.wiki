@@ -1,4 +1,5 @@
-# Steps
+# How to Set Up?
+## Steps
 ## 1. Cloning the repository
 Clone this repository using git clone.
 
