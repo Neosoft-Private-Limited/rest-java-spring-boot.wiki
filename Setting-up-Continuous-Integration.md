@@ -1,4 +1,4 @@
----# <i class="fa fa-stethoscope"></i> Setting up Continuous Integration
+# <i class="fa fa-stethoscope"></i> Setting up Continuous Integration
 
 Setting up Continuous Integration (CI) for a JHipster application is more complex than for a classic typical Spring MVC application because of the complexity associated with maintaining a build composed of 2 software stacks:
 
