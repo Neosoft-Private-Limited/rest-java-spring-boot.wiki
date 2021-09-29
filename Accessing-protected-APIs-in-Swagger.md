@@ -22,3 +22,5 @@ Access the available endpoints at
 * Click Authorize button & paste the JWT
 * Click Authorize
 * Now you will be able to access the protected API endpoints
+
+[![VSIX](https://user-images.githubusercontent.com/52003038/135224031-7765c742-b5de-4f12-a3b8-b3919acbe06a.PNG)](https://user-images.githubusercontent.com/52003038/135220586-b0ff0127-919b-4ef7-a6c5-50e49511b44c.mp4)
