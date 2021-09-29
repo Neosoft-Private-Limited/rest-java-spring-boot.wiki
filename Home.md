@@ -25,5 +25,5 @@ This project uses Gradle for dependency management. After cloning, refresh the G
 Access the available endpoints at
 > http://localhost:8080/swagger-ui/index.html?configUrl=/v3/api-docs/swagger-config
 
-[![VSIX](https://user-images.githubusercontent.com/80381121/131610265-7fd6c1b1-42bf-4a48-a036-68e78a50b9d8.png)](https://user-images.githubusercontent.com/52003038/135220555-c6c27b73-e08c-4240-902b-7bed95b184d7.mp4)
+[![VSIX](https://user-images.githubusercontent.com/52003038/135224017-1d81ce1c-626d-4044-ac36-a0548ad28af5.png)](https://user-images.githubusercontent.com/52003038/135220555-c6c27b73-e08c-4240-902b-7bed95b184d7.mp4)
 
