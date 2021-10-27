@@ -12,7 +12,7 @@ Here response body defines _Success Status_, _Message_, _Error(if any)_ and _Dat
 
 ![ResponseBody](https://user-images.githubusercontent.com/65208936/139054075-66c27566-489d-4055-9a95-fa2c0f1663eb.png)
 
-**Describing Request Body**
+**Request Body**
 
 The POST, PUT and PATCH requests can have the request body (payload), such as JSON or XML data. In Swagger terms, the request body is called a body parameter. 
 Many APIs transmit data as an object, such as JSON. Schema for an object should specify _type: object_ and properties for that object. For example, the
