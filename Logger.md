@@ -84,7 +84,7 @@ logs when a method is entered and exited
     }
 
 
-Logger code
+Create a class named LoggingAspect at location com.springboot.rest.aop.logging
 
 
      public class LoggingAspect {
