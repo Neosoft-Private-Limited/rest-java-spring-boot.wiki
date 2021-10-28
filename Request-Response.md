@@ -36,7 +36,7 @@ Using DTOs on RESTful APIs written in Spring Boot application is that they can h
 DTO helps you to keep the integrity of data on spring application.
 
 ### ModelMapper
-To avoid having to write boilerplate code to map DTOs into entities and vice-versa, we are going to use a library called ModelMapper. The goal of ModelMapper is to make object mapping easy by automatically determining how one object model maps to another. This library is quite powerful and accepts a whole bunch of configurations to streamline the mapping process, but it also favors convention over configuration by providing a default behavior that fits most cases.
+To avoid having to write boilerplate code to map DTOs into entities and vice-versa, we are using a library called ModelMapper. The goal of ModelMapper is to make object mapping easy by automatically determining how one object model maps to another. This library is quite powerful and accepts a whole bunch of configurations to streamline the mapping process, but it also favors convention over configuration by providing a default behavior that fits most cases.
 
 
 
