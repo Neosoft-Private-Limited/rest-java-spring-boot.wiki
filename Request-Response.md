@@ -32,7 +32,7 @@ Here we take SampleEntityDTO object as a request and it will return ResponseEnti
 **DTOs** are used only to transfer data from one process or context to another. As such, they are without behavior - except for very basic and usually standardised storage and retrieval functions.
 
 ### Why we need DOT and Entity
-Using DTOs on RESTful APIs written in Spring Boot is that they can help hiding implementation details of domain objects (ie. entities). Exposing entities through endpoints can become a security issue if we do not carefully handle what properties can be changed through what operations.
+Using DTOs on RESTful APIs written in Spring Boot application is that they can help hiding implementation details of domain objects (ie. entities). Exposing entities through endpoints can become a security issue if we do not carefully handle what properties can be changed through what operations.
 DTO helps you to keep the integrity of data on spring application.
 
 ### ModelMapper
