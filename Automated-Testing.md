@@ -58,3 +58,9 @@ The purposes of unit testing are:
 
 ### SonarCloud
 We have also integrated it with **sonarCloud**. [Click here](https://sonarcloud.io/summary/new_code?id=NeoSOFT-Technologies_rest-java-spring-boot&pullRequest=115)  to **sign-in(through github account credentials)** to sonarCloud and go to **Coverage**.
+
+![sonar lint](https://user-images.githubusercontent.com/65208936/139444446-5f7d7731-f905-4d19-8197-51a5a48b8b30.PNG)
+
+It will show code coverage for that test case.
+
+![sonar lint coverage](https://user-images.githubusercontent.com/65208936/139444433-b328194c-e9c9-4938-a1b0-9092e0edca98.PNG)
