@@ -57,3 +57,7 @@ The purposes of unit testing are:
 ![AT3](https://user-images.githubusercontent.com/65208936/139247632-d9b33de8-ec79-4193-a4e2-43fe8e8ef768.png)
 
 
+### SonarLint
+
+We have also integrated it with **sonarCloud**. [Click here](https://sonarcloud.io/dashboard?id=NeoSOFT-Technologies_rest-java-spring-boot)  to **sign-in(through github account credentials)** to sonarCloud and go to **Coverage**.
+
