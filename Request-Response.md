@@ -20,9 +20,9 @@ Event/POST operation with this JSON body:
 
 ![RequestBody](https://user-images.githubusercontent.com/65208936/139054574-d48d12e4-019b-4612-ab4c-1dfc7eea5ebe.png)
 
-Here we take SampleEntityDTO object as a request and it will return ResponseEntity as a response. 
+Here we take SampleEntityDTO object as a request and it will return sampleEntityRepository as a response. 
 
-![RequestBody](https://user-images.githubusercontent.com/65208936/139204043-95548e6a-ebfb-4de0-99fe-d9fc39170d2d.png)
+![DTOEntity](https://user-images.githubusercontent.com/65208936/139445375-0685b733-8b3e-4746-b072-8ecb7a0d8737.png)
 
 
 ### What is DTO and Entity
