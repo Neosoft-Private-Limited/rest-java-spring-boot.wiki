@@ -49,4 +49,10 @@ These are the _All Workflows_,
 
 **Integration Test running steps -**
 
-![CI4](https://user-images.githubusercontent.com/65208936/139411795-370ecaff-94f9-4111-9c77-279fc1771577.png)
+We have run **./gradlew test integrationTest jacocoTestReport** command on console
+
+![CI4](https://user-images.githubusercontent.com/65208936/139414952-37e311fa-af8e-4926-a803-254f2f9f9719.png)
+
+Build Result -**
+
+![CI5](https://user-images.githubusercontent.com/65208936/139411795-370ecaff-94f9-4111-9c77-279fc1771577.png)
