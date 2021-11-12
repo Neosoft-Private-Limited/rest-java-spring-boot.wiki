@@ -43,7 +43,7 @@ To test our code with some useful endpoints, we needed a test server. Below are 
 >> * *readLine()* method from BufferedReader class helps reading the texts line by line.
 >> Refer below output from the above code-
 ![eclipse_tU5U5GriT3](https://user-images.githubusercontent.com/54974620/141428407-e09d07e6-7a16-405d-9a5c-ced4d04cb528.png)
-
+>> * As we can see in the above output that *parameters- hero & power* are displayed in the ***form*** key rather than ***args*** key. That is due to the request here being the *POST request*.
 
 
 
