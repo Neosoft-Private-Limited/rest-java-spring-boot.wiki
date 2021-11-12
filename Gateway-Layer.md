@@ -22,7 +22,7 @@ To test our code with some useful endpoints, we needed a test server. Below are 
 
 ![eclipse_hwjVqUtynL](https://user-images.githubusercontent.com/54974620/141426339-3e26f623-9c64-47b5-9f2c-64cfa3ab0ca4.png)
 
->> Here, ***urlObj*** is the URL object created to establish the connection later on.
+>> Here, ***url*** is the URL object created to establish the connection further.
 
 > ### Reading http header information:
 
