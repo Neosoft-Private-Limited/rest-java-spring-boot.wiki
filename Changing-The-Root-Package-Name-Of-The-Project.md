@@ -9,6 +9,6 @@
 
 4. Invalidate IDE Cache and rebuild the project
 
-## IF DATABASE SCHEMA NAME CHANGED:
+## Database Schema Name Changes:
 
 1. Go to application.yml and application-prod.yml and change the data source URL accordingly.
