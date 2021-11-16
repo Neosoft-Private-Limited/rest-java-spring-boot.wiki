@@ -1,4 +1,4 @@
-# Procedure to change "com.springboot.rest" to "com.package.subpackage"
+# Procedure
 
 1. Change @SpringBootApplication(scanBasePackages={"com.springboot.rest"}) to @SpringBootApplication(scanBasePackages={"com.package.subpackage"}) in SpringBootApp
 
