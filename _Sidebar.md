@@ -20,6 +20,7 @@
 *  [Authentication](https://github.com/NeoSOFT-Technologies/rest-java-spring-boot/wiki/JSON-Web-Tokens)
 *  [Actuator](https://github.com/NeoSOFT-Technologies/rest-java-spring-boot/wiki/Spring-Boot-Actuator)
 
+### [Http Gateway Layer](https://github.com/NeoSOFT-Technologies/rest-java-spring-boot/wiki/Gateway-Layer)
 
 ### [Caching Mechanism](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Caching-Mechanism)
 
