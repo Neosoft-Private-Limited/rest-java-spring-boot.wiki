@@ -78,6 +78,92 @@ The followings are the characteristics of the pattern.
 
 ## Write-Through Cache
 
-   In this method, the information is first written to the cache before the main database. The cache is logically in between the Application, through which the client interacts, and the database. Therefore, if a client requests for anything the application does not have to check in the cache for its availability since it is already there. It directly retrieves from the cache memory and serves the client.
+   Write-through caching is a caching strategy in which the cache and database are updated almost simultaneously. When we want to update the information in the cache, we first update the cache itself, and then propagate the same update to the underlying database.
+
+![write-through](https://user-images.githubusercontent.com/65208936/144550797-438dd528-1b78-4fcc-a478-44b166ddc56a.png)
+
+Redisson includes functionality for write-through caching in Redis by using the RMap interface.
+
+
+       @Bean
+       public RMapCache<Long, SampleEntity> userRMapCache() {
+            final RMapCache<Long, SampleEntity> userRMapCache = redissonClient.getMapCache(CACHE_NAME,MapOptions.<Long, SampleEntity>defaults()
+                .writer(getMapWriter()).loader(getMapLoader())
+                .writeMode(MapOptions.WriteMode.WRITE_THROUGH));
+            return userRMapCache;
+       }
+
+When the Map entry is being updated method won't return until Redisson update it in an external storage using MapWriter object. Code example:
+
+
+        private MapWriter<Long, SampleEntity> getMapWriter() {
+            return new MapWriter<Long, SampleEntity>() {
+
+            @Override
+            public void write(final Map<Long, SampleEntity> map) {
+                logger.info("*********************** write");
+                map.forEach( (k, v) -> {
+                	
+                	WriteThroughCacheEntityDTO sampleEntityDTO=new WriteThroughCacheEntityDTO();
+                	sampleEntityDTO.setId(v.getId());
+                	sampleEntityDTO.setAge(v.getAge());
+                	sampleEntityDTO.setName(v.getName());
+                	sampleEntityDTO.setPassword(v.getPassword());
+                	sampleEntityDTO.setPhone(v.getPhone());
+                	
+                    userJPAAdapter.save(sampleEntityDTO);
+                });
+            }
+
+            @Override
+            public void delete(Collection<Long> keys) {
+                logger.info("*********************** delete");
+                keys.stream().forEach(e -> {
+                    userJPAAdapter.deleteById(e);
+                    
+                });
+              
+            }
+        };
+    }   
+
+### Write-Through Cache Video:
+
+
+## Read-Through Cache
+Read-through cache sits in-line with the database. When there is a cache miss, it loads missing data from database, populates the cache and returns it to the application. Read-through caches work best for read-heavy workloads when the same data is requested many times. 
+
+![read-through](https://user-images.githubusercontent.com/65208936/144550809-6c6ce8dc-841f-41d7-9d4d-77ddfb7dd2a8.png)
+
+If requested entry doesn't exist in the Redisson Map object when it will be loaded using provided MapLoader object. Code example:
+
+
+         private MapLoader<Long, ReadThroughEntity> getMapLoader(){
+		return new MapLoader<Long, ReadThroughEntity>() {
+
+			@Override
+			public ReadThroughEntity load(Long key) {
+				logger.info("@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ ReadThroughEntity load(Long key)");
+				
+				return sampleEntity2JpaAdapter.findById(key).get();
+			}
+
+			@Override
+			public Iterable<Long> loadAllKeys() {
+				logger.info("############################## Itrerable<Long> loadAllKeys()");
+				List<Long> list = new ArrayList<Long>() {
+
+					/**
+					 * 
+					 */
+					private static final long serialVersionUID = 1L;};
+				List<ReadThroughEntity> list1 = sampleEntity2JpaAdapter.findAll();
+				for(ReadThroughEntity sample : list1) {
+					list.add(sample.getId());
+				}
+				return list;
+			}
+		};
+	}
 
 
