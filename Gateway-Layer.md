@@ -50,7 +50,7 @@ To test our code with some useful endpoints, we needed a test server. Below are 
 
 **HTTP Gateway Video**
 
-[![VSIX](https://user-images.githubusercontent.com/52003038/135224031-7765c742-b5de-4f12-a3b8-b3919acbe06a.PNG)](https://user-images.githubusercontent.com/65208936/144046230-892b69f2-e99e-4140-9bf0-aa84ed6d4d7e.mp4)
+[![GateWay](https://user-images.githubusercontent.com/52003038/135224031-7765c742-b5de-4f12-a3b8-b3919acbe06a.PNG)](https://user-images.githubusercontent.com/65208936/144046230-892b69f2-e99e-4140-9bf0-aa84ed6d4d7e.mp4)
 
 
 
